@@ -1,0 +1,10 @@
+name: ara5086
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Illustrated Watercolour Organizer — illustrated watercolour organizer with cards, collections, records and shared responsibilities (ARA 5086, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5086:
+    main: src/main.cr
